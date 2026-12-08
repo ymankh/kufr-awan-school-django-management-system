@@ -14,3 +14,4 @@ Pipfile.lock
 .vscode/settings.json
 /.vscode/
 /csv/
+/static/

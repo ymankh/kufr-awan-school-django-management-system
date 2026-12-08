@@ -14,6 +14,8 @@ Welcome to the **Student Attendance and Notes Monitoring System** repository! Th
 
 ## Installation
 
+Use Python 3.10 or later.
+
 1. Clone this repository to your local machine using: 
    ```
    https://github.com/ymankh/kufr-awan-school-django-management-system.git
@@ -45,6 +47,8 @@ Welcome to the **Student Attendance and Notes Monitoring System** repository! Th
    ```
 
 7. Access the application through your web browser at `http://localhost:8000`.
+
+For deployment, run `python manage.py collectstatic` to generate the current admin and Debug Toolbar assets.
 
 ## Usage
 
